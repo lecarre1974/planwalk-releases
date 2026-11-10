@@ -1,0 +1,23 @@
+Plan Walk
+Copyright (c) 2026 Polk & Zane LLC. All rights reserved.
+
+Plan Walk is proprietary software. It is not open source and is not free software.
+
+You may install and use Plan Walk only under a written licence agreement signed with Polk & Zane LLC, and only
+as that agreement allows. Without such an agreement you have no right to use, copy, modify, distribute,
+sublicense or sell Plan Walk or any part of it. Access to a copy of Plan Walk, by download or otherwise, does
+not by itself give you a licence.
+
+Plan Walk includes third-party components that are licensed to you under their own licences, not this one.
+They are listed in docs/sbom.json, with their licence texts in licenses/ (see licenses/README.txt), and in
+docs/DEPENDENCIES.md. Nothing in this notice or in your licence agreement limits your rights under those
+licences. In particular, you may modify or replace the libvips libraries (LGPL-3.0-or-later) and reverse
+engineer Plan Walk to debug such modifications, as licenses/README.txt describes.
+
+Plan Walk is "commercial computer software" and "commercial computer software documentation" as those terms
+are used in FAR 12.212 and DFARS 227.7202. Government users acquire it only with the rights set out in the
+licence agreement.
+
+Except as your licence agreement says otherwise, Plan Walk is provided "as is", without warranty of any kind.
+
+Contact Polk & Zane LLC about licensing.
