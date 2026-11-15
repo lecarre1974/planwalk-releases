@@ -8,6 +8,9 @@ around the room from their desk, while others work on the same project and see e
 It runs entirely on your network with its own logins, makes no outbound connections, and works in Chrome and
 Firefox on Windows desktops, including VMware Horizon virtual desktops without a graphics card.
 
+**[Watch the one-minute overview video](video/PlanWalk-overview.mp4)** (1080p, about 42 MB), or the
+[smaller 720p copy](video/PlanWalk-overview-small.mp4) (about 15 MB). It has captions and no sound.
+
 ![A floor plan with numbered pins and the list of locations](images/finding-your-way-around-a-plan.webp)
 
 ## What it does
